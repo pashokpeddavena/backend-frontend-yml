@@ -1,0 +1,65 @@
+1. Add NGINX Ingress Helm repository
+helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+
+helm repo update
+2. Install NGINX Ingress with NLB
+
+Use this command:
+
+helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx \
+--namespace ingress-nginx \
+--create-namespace \
+--set controller.service.type=LoadBalancer \
+--set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-type"="external" \
+--set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-nlb-target-type"="ip" \
+--set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
+
+
+Here is a simple Kubernetes Ingress YAML for your frontend-service.
+1. ingress.yaml
+
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: frontend-ingress
+  namespace: default
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: 
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend-service
+                port:
+                  number: 3000 #(container port number)
+
+
+
+
+
+env:
+  - name: AWS_REGION
+    value: "us-east-1"
+
+  - name: S3_BUCKET
+    value: "ashok-197215503968-us-east-1-an"
+
+  - name: DB_HOST
+    value: "database-1.cyv2ccw2c976.us-east-1.rds.amazonaws.com"
+
+  - name: DB_PORT
+    value: "5432"
+
+  - name: DB_NAME
+    value: "postgres"
+
+  - name: DB_USER
+    value:postgres
+
+  - name: DB_PASSWORD
+    vale:"ashok123456789"
+
