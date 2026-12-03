@@ -1,0 +1,15 @@
+env:
+            - name: AWS_REGION
+              value: us-east-1
+            - name: S3_BUCKET
+              value: YOUR_PRIVATE_S3_BUCKET
+            - name: DB_HOST
+              value: YOUR_RDS_ENDPOINT
+            - name: DB_PORT
+              value: "5432"
+            - name: DB_NAME
+              value: YOUR_DATABASE_NAME
+            - name: DB_USER
+              value: 
+            - name: DB_PASSWORD
+              value: 

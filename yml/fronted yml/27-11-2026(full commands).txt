@@ -1,0 +1,82 @@
+ubuntu@ip-172-31-14-88:~$ history
+    1  clear
+    2  git clone https://github.com/vamsikrishnamraju-k/terraform.git
+    3  ls
+    4  cd terraform
+    5  cd root
+    6  ls
+    7  terraform plan
+    8  terraform init
+    9  terraform plan
+   10  aws configure
+   11  terraform plan
+   12  aws configure list
+   13  aws login
+   14  terraform plan
+   15  aws configure
+   16  terraform plan
+   17  terraform apply
+   18  aws eks update kube-config --name vamsi
+   19  aws eks update-kubeconfig --name vamsi
+   20  clear
+   21  sudo apt update
+   22  clear
+   23  vi kubectl.sh
+   24  sh kubectl.sh
+   25  vi helm.sh
+   26  sh helm.sh
+   27  vi terraform1.sh
+   28  sh terraform1.sh
+   29  vi awscli.sh
+   30  sh awscli.sh
+   31  vi docker.sh
+   32  sh docker.sh
+   33  ls
+   34  git clone https://github.com/vamsikrishnamraju-k/Cloud-Share.git
+   35  ls
+   36  cd Cloud-Share
+   37  ls'
+   38  ls
+   39  cd application
+   40  ls
+   41  cd frontend
+   42  ls
+   43  sudo docker build -t ashok8978/frontend:v4 .
+   44  sudo docker images
+   45  sudo docker push ashok8978/frontend:v4
+   46  sudo docker login
+   47  sudo docker push ashok8978/frontend:v4
+   48  sudo docker run -d -p 80:3000 --name frontend frontend:v4
+   49  sudo docker run -d -p 80:3000 --name ashok8978 frontend:v4
+   50  sudo docker login
+   51  sudo docker run -d -p 80:3000 --name ashok8978 frontend:v4
+   52  docker images
+   53  sudo docker images
+   54  sudo docker run -d -p 80:3000 --name ashok frontend:v4
+   55  sudo docker run -d -p 80:3000 --name ashok8978/frontend:v4
+   56  sudo docker run -d -p 80:3000 --name ashok  ashok8978/frontend:v4
+   57  sudo docker ps
+   58  cd ..
+   59  ls
+   60  cd backends
+   61  ls
+   62  cd simple
+   63  ls
+   64  sudo docker build -t ashok8978/backend:v4 .
+   65  sudo docker push ashok8978/backend:v4
+   66  cd ..
+   67  helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+   68  helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace --set controller.service.type=LoadBalancer --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-type"="external" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-nlb-target-type"="ip" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
+   69  vi ingress.yml
+   70  kubectl apply -f ingress.yml
+   71  vi front.yml
+   72  kubectl apply -f front.yml
+   73  kubectl get pods
+   74  vi sa.yml
+   75  kubectl apply -f sa.yml
+   76  vi back.yml
+   77  kubectl apply -f back.yml
+   78  kubectl get pods
+   79  clear
+   80  history
+ubuntu@ip-172-31-14-88:~$

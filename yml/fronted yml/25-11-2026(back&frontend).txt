@@ -1,0 +1,247 @@
+ubuntu@ip-172-31-12-19:~$ histroy
+histroy: command not found
+ubuntu@ip-172-31-12-19:~$ history
+    1  clear
+    2  vi kubectl.sh
+    3  sh kubectl.sh
+    4  vi terraform1.sh
+    5  sh terraform1.sh
+    6  vi awscli.sh
+    7  sh awscli.sh
+    8  sudo apt update
+    9  sudo apt install docker.io
+   10  git clone https://github.com/vamsikrishnamraju-k/FileUpload-App.git
+   11  ls
+   12  cd FileUpload-App
+   13  ls
+   14  cd application
+   15  ls
+   16  cd frontend
+   17  ls
+   18  sudo usermod -aG docker ubuntu
+   19  sudo reboot
+   20  clear
+   21  ls
+   22  cd FileUpload-App
+   23  ls
+   24  cd application
+   25  ls
+   26  cd frontend
+   27  ls
+   28  sudo docker build -t frontend:latest .
+   29  sudo docker login
+   30  sudo docker push ashok8978/frontend:latest
+   31  sudo docker images
+   32  sudo docker rmi
+   33  frontend:latest
+   34  sudo docker rmi ae9c2d26c2f8
+   35  sudo docker images
+   36  sudo docker push ashok8978/frontend:latest
+   37  suo docker tag frontend push ashok8978/frontend:latest
+   38  sudo docker tag frontend push ashok8978/frontend:latest
+   39  sudo docker frontend push ashok8978/frontend:latest
+   40  sudo docker tag frontend:latest ashok8978/frontend:latest
+   41  docker images
+   42  sudo docker build -t frontend:latest
+   43  sudo docker build -t frontend:latest .
+   44  sudo docker tag frontend:latest ashok8978/frontend:latest
+   45  sudo docker push ashok8978/frontend:latest
+   46  sudo docker run -d -p 3000:80 --name frontend:latest
+   47  sudo docker run -d -p 3000:80 --name ashok8978 frontend:latest
+   48  sudo docker images
+   49  sudo docker ps -a
+   50  sudo docker stop 1de4b8416f06
+   51  docker ps -a
+   52  sudo docker rm 1de4b8416f06
+   53  sudo docker run -d -p 80:3000 --name ashok8978 frontend:latest
+   54  sudo docker ps -a
+   55  sudo docker stop a85b79e4a426
+   56  sudo docker rm a85b79e4a426
+   57  sudo docker run -d -p 3000:80 --name ashok8978 frontend:latest
+   58  sudo docker ps -a
+   59  sudo docker stop 764a518f701f
+   60  sudo docker rm 764a518f701f
+   61  sudo docker run -d -p 80:3000 --name ashok8978 frontend:latest
+   62  sudo docker ps -a
+   63  cd
+   64  ls
+   65  cd FileUpload-App
+   66  ls
+   67  cd application
+   68  ls
+   69  cd backend
+   70  cd backends
+   71  ls
+   72  cd simple
+   73  ls
+   74  sudo docker build -t backends:latest .
+   75  sudo docker tag backends:latesh ashok8978/backends:latest
+   76  sudo docker images
+   77  sudo docker login
+   78  sudo docker tag backends:latest ashok8978/backends:latest
+   79  sudo docker push ashok8978/backends:latest
+   80  sudo docker images
+   81  sudo docker ps -a
+   82  sudo docker run -d -p 8080:5000 --name ashok8978 backends:latest
+   83  sudo docker run -d --name backends -p 8080:5000 backends:latest
+   84  sudo docker ps -a
+   85  sudo docker stop f29662ed94e3
+   86  sudo docker rm f29662ed94e3
+   87  docker images
+   88  docker ps -a
+   89  sudo docker run -d -p 8080 --name backends:latest
+   90  sudo docker run -d -p 8080 --name backends backends:latest
+   91  sudo docker ps -a
+   92  clear
+   93  ls
+   94  git clone https://github.com/vamsikrishnamraju-k/terraform.git
+   95  ls
+   96  cd terraform
+   97  ls
+   98  cd root
+   99  ls
+  100  terraform init
+  101  terraform plan
+  102  aws configure
+  103  terraform plan
+  104  terraform apply
+  105  clear
+  106  vi helm.sh
+  107  sh helm.sh
+  108  helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx
+  109  helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace --set controller.service.type=LoadBalancer --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-type"="external" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-nlb-target-type"="ip" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
+  110  aws eks update-kubeconfig --name vamsi
+  111  helm upgrade --install ingress-nginx ingress-nginx/ingress-nginx --namespace ingress-nginx --create-namespace --set controller.service.type=LoadBalancer --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-type"="external" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-nlb-target-type"="ip" --set controller.service.annotations."service\.beta\.kubernetes\.io/aws-load-balancer-scheme"="internet-facing"
+  112  vi ingress.yml
+  113  kubectl apply -f ingress.yml
+  114  vi front.yml
+  115  kubectl apply -f front.yml
+  116  kubectl get pods
+  117  kubectl get ns
+  118  kubectl get pods
+  119  vi back.yml
+  120  kubectl apply -f back.yml
+  121  vi back.yml
+  122  kubectl apply -f back.yml
+  123  kubectl get pods
+  124  kubectl describe pod backend-5897d8f486-l7d8c
+  125  kubectl get pods
+  126  kubectl logs backend-5897d8f486-l7d8c
+  127  vi back.yml
+  128  kubectl apply -f bac.yml
+  129  kubectl apply -f back.yml
+  130  kubectl get pods
+  131  kubectl rollout restart depoly backend
+  132  kubectl rollout restart deploy backend
+  133  kubectl get pods
+  134  kubectl delete -f back.yml
+  135  kubectl apply -f back.yml
+  136  kubectl get pods
+  137  kubectl apply -f back.yml
+  138  kubectl get pods
+  139  kubectl rollout restart deploy backend
+  140  kubectl get pods
+  141  kubectl logs backend-7f5964c47c-khld6
+  142  aws eks describe-cluster --name vamsi --region us-east-1 --query "cluster.resourcesVpcConfig"
+  143  aws rds describe-db-instances --db-instance-identifier database-1 --region us-east-1 --query "DBInstances[0].DBSubnetGroup.VpcId"
+  144  aws rds describe-db-instances --db-instance-identifier database-1 --region us-east-1 --query "DBInstances[0].[DBInstanceStatus,Endpoint.Address,Endpoint.Port,PubliclyAccessible]"
+  145  sudo apt update
+  146  sudo apt install netcat-openbsd -y
+  147  kubectl run postgres-test   --image=postgres:16   --restart=Never   -- sleep 3600
+  148  kubectl exec -it postgres-test -- bash
+  149  aws eks describe-cluster --name vamsi --region us-east-1 --query "cluster.resourcesVpcConfig.clusterSecurityGroupId"
+  150  aws rds describe-db-instances --db-instance-identifier database-1 --region us-east-1 --query "DBInstances[0].VpcSecurityGroups"
+  151  vi back.yml
+  152  vi secret.yaml
+  153  clear
+  154  ls
+  155  kubectl delete -f back.yml
+  156  kubectl delete -f secret.yaml
+  157  kubectl apply -f secret.yaml
+  158  kubetl get secret
+  159  kubectl get secret
+  160  kubectl apply -f back.yml
+  161  kubetl get pods
+  162  kubectl get pods
+  163  clear
+  164  ls
+  165  clear
+  166  vi back.yml
+  167  kubectl apply -f back.yml
+  168  kubectl get pods
+  169  clear
+  170  ls
+  171  clear
+  172  kubectl get pods
+  173  kubectl describe pods backend-66cfbfdc6f-8288k
+  174  clear
+  175  ls
+  176  kubectl get svc
+  177  vi front.yml
+  178  kubectl aply -f front.yml
+  179  kubectl apply -f front.yml
+  180  kubectl get pods
+  181  clear
+  182  kubectl get pods
+  183  kubectl get ing
+  184  kubectl logs backend-66cfbfdc6f-8288k
+  185  kubectl get pods
+  186  clear
+  187  ls
+  188  kubectl get pods
+  189  kubectl get logs backend-66cfbfdc6f-8288k
+  190  kubectl logs backend-66cfbfdc6f-8288k
+  191  clear
+  192  kubectl get pods
+  193  kubectl logsnfrontend-6f8b6d495d-2tgwb
+  194  kubectl log frontend-6f8b6d495d-2tgwb
+  195  kubectl logs frontend-6f8b6d495d-2tgwb
+  196  clear
+  197  ls
+  198  ls
+  199  cd FileUpload-App
+  200  cd backend
+  201  ls
+  202  clear
+  203  ls
+  204  cd appliations
+  205  cd applications
+  206  cd application
+  207  cd backend
+  208  cd backends
+  209  clear
+  210  ls
+  211  cd simple
+  212  ls
+  213  vi appp.py
+  214  vi Dockerfile
+  215  clear
+  216  ls
+  217  docker build -t ashok8978/backend:v1 .
+  218  dokcer push ashok8978/backend:v1
+  219  docker push ashok8978/backend:v1
+  220  docker login
+  221  docker push ashok8978/backend:v1
+  222  cd ..
+  223  cd application
+  224  clear
+  225  ls
+  226  cd frotend
+  227  cd frontend
+  228  ls
+  229  vi server.js
+  230  docker build -t ashok8978\forntend:v1 .
+  231  docker push ashok8978\forntend:v1
+  232  docker login
+  233  docker push ashok8978\forntend:v1
+  234  sudo docker push ashok8978\forntend:v1
+  235  clear
+  236  docker images
+  237  dcoker build -t ashok8978/frontend:v1 .
+  238  docker build -t ashok8978/frontend:v1 .
+  239  docker images
+  240  docker push ashok8978/frontend:v1
+  241  clear
+  242  histroy
+  243  history
+ubuntu@ip-172-31-12-19:~$
